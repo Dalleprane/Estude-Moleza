@@ -1,0 +1,1699 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 14 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 8323 >>
+stream
+q
+0.059 0.090 0.165 rg
+44.00 712.00 507.00 84.00 re
+f
+Q
+q
+0.078 0.722 0.651 rg
+44.00 712.00 6.00 84.00 re
+f
+Q
+q
+0.945 0.961 0.976 rg
+BT
+/F2 17.50 Tf
+1 0 0 1 62.00 768.00 Tm
+(Plano Mestre de Estudos & Execu\347\343o Di\341ria) Tj
+ET
+Q
+q
+0.580 0.639 0.722 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 62.00 749.00 Tm
+(Trainee GLPI \(M\363dulo 3\) \225 Combo Linux + Docker \225 Bootcamp Microsoft DP-900 \225 Leitura & Chamados) Tj
+ET
+Q
+q
+0.078 0.722 0.651 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 62.00 730.00 Tm
+(Atualizado em 10/12/2026 \225 Integrado ao Painel Di\341rio de Execu\347\343o \(salvamento autom\341tico + cron\364metro\)) Tj
+ET
+Q
+q
+0.051 0.580 0.533 rg
+44.00 674.00 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 678.00 Tm
+(1. Vis\343o Geral da Rotina Di\341ria e Estrat\351gia Anti-Dispers\343o) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 668.00 507.00 0.60 re
+f
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 646.30 Tm
+(Este plano consolida todas as suas frentes atuais em uma rotina sustent\341vel, evitando tentar estudar tudo ao) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 632.53 Tm
+(mesmo tempo. A prioridade imediata \351 destravar a Trilha do Trainee \(GLPI M\363dulo 3\) enquanto mant\351m const\342ncia) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 618.75 Tm
+(di\341ria nos chamados, na leitura e no avan\347o progressivo de Linux, Docker e DP-900.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 601.18 Tm
+(\225 Fila de Chamados \(hor\341rio \372til\): Resolver pelo menos 1 chamado por dia \372til, priorizando os mais simples ou) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 587.88 Tm
+(antigos at\351 zerar a fila.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 571.58 Tm
+(\225 Leitura Di\341ria \(30 min/dia\): 15 min de leitura educacional \(livros do Trainee\) + 15 min de leitura recreativa) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 558.28 Tm
+(antes de dormir, registrando at\351 3 ideias-chave.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 541.98 Tm
+(\225 Bloco T\351cnico Noturno \(45\22650 min\): Apenas 1 foco principal por noite na semana \372til para evitar fadiga e) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 528.68 Tm
+(dispers\343o.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 512.38 Tm
+(\225 Regra dos 10 Minutos + Onde Parei: Nos dias dif\355ceis, comprometa-se com 10 minutos no cron\364metro do painel.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 499.08 Tm
+(Ao encerrar, anote exatamente a aula/comando em que parou.) Tj
+ET
+Q
+q
+0.940 0.980 0.980 rg
+0.078 0.722 0.651 RG
+0.90 w
+44.00 406.28 507.00 86.00 re
+B
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 10.00 Tf
+1 0 0 1 56.00 474.28 Tm
+(Por que o combo Linux + Docker entra em duas fases?) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.20 Tf
+1 0 0 1 56.00 458.28 Tm
+(Linux e Docker s\343o totalmente complementares: Docker depende diretamente de terminal, permiss\365es de) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.20 Tf
+1 0 0 1 56.00 445.28 Tm
+(usu\341rios/grupos, redes e servi\347os do Linux. Para n\343o repetir a dispers\343o anterior, nas Semanas 1 a 4 voc\352 firma) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.20 Tf
+1 0 0 1 56.00 432.28 Tm
+(os M\363dulos 1 e 2 de Linux; a partir da Semana 5 \(Fase 2\), Docker entra no combo de ter\347a e s\341bado com base) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.20 Tf
+1 0 0 1 56.00 419.28 Tm
+(s\363lida.) Tj
+ET
+Q
+q
+0.051 0.580 0.533 rg
+44.00 376.28 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 380.28 Tm
+(2. Rota\347\343o Semanal Consciente \(Fase 1 e Fase 2\)) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 370.28 507.00 0.60 re
+f
+Q
+q
+0.118 0.161 0.231 rg
+44.00 336.28 507.00 22.00 re
+f
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 343.28 Tm
+(Dia) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 120.00 343.28 Tm
+(Foco T\351cnico da Noite) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 265.00 343.28 Tm
+(Dura\347\343o) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 330.00 343.28 Tm
+(Observa\347\343o / Transi\347\343o Fase 2) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 302.52 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 322.48 Tm
+(Segunda) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 322.48 Tm
+(Trainee \225 GLPI M\363dulo 3) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 322.48 Tm
+(50 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 322.48 Tm
+(Prioridade m\341xima: sair do zero e avan\347ar no) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 310.60 Tm
+(MC6\226MC10 / GATE 3.) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 268.76 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 288.72 Tm
+(Ter\347a) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 288.72 Tm
+(Linux Fundamentals \(DIO\)) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 288.72 Tm
+(45 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 288.72 Tm
+(Fase 1: M\363d. 1 e 2. Fase 2: combo 25m Linux + 25m) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 276.84 Tm
+(Docker.) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 235.00 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 254.96 Tm
+(Quarta) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 254.96 Tm
+(Trainee \225 GLPI M\363dulo 3) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 254.96 Tm
+(50 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 254.96 Tm
+(Pr\341tica em VM/stack \(Apache, PHP-FPM, MariaDB\) +) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 243.08 Tm
+(anota\347\365es.) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 201.24 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 221.20 Tm
+(Quinta) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 221.20 Tm
+(Bootcamp Microsoft DP-900) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 221.20 Tm
+(45 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 221.20 Tm
+(Conceitos de dados no Azure + acompanhar regras do) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 209.32 Tm
+(voucher na DIO.) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 167.48 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 187.44 Tm
+(Sexta) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 187.44 Tm
+(Trainee \225 GLPI M\363dulo 3) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 187.44 Tm
+(50 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 187.44 Tm
+(Fechamento da meta semanal da trilha e revis\343o) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 175.56 Tm
+(pr\341tica.) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 133.72 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 153.68 Tm
+(S\341bado) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 153.68 Tm
+(Bloco Combo Pr\341tico) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 153.68 Tm
+(75\22690 min) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 153.68 Tm
+(Fase 1: 45m Linux + 30m DP-900. Fase 2: 45m) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 141.80 Tm
+(Docker + 30m Revis\343o.) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 99.96 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 119.92 Tm
+(Domingo) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 120.00 119.92 Tm
+(Descanso T\351cnico) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 265.00 119.92 Tm
+(Opcional) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 119.92 Tm
+(Sem aulas t\351cnicas obrigat\363rias; manter apenas os) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 330.00 108.04 Tm
+(30 min de leitura.) Tj
+ET
+Q
+q
+0.820 0.860 0.900 RG 0.60 w
+44.00 38.00 m 551.00 38.00 l S
+0.450 0.510 0.600 rg
+BT /F1 8.20 Tf
+1 0 0 1 44.00 26.00 Tm
+(Painel Di\341rio de Execu\347\343o \227 Plano Integrado de Estudos) Tj ET
+BT /F1 8.20 Tf
+1 0 0 1 493.00 26.00 Tm
+(P\341gina 1 de 3) Tj ET
+Q
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 10304 >>
+stream
+q
+0.051 0.580 0.533 rg
+44.00 776.00 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 780.00 Tm
+(3. Trilha do Trainee \227 M\363dulo 3: GLPI \(Urgente: Sair do Zero\)) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 770.00 507.00 0.60 re
+f
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 748.30 Tm
+(O M\363dulo 3 possui previs\343o total de 7 semanas de estudo + 2 semanas de Gate \(6 entregas no total\). Para vencer) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 734.53 Tm
+(a in\351rcia inicial, execute hoje o Passo 0: abrir o link da trilha, ler o escopo do MC6 e subir o ambiente/VM base) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 720.75 Tm
+(em uma sess\343o de 20 minutos.) Tj
+ET
+Q
+q
+0.118 0.161 0.231 rg
+44.00 690.68 507.00 22.00 re
+f
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 697.68 Tm
+(C\363digo) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 112.00 697.68 Tm
+(Etapa do M\363dulo 3 \227 GLPI: Instala\347\343o e Opera\347\343o do Dia a Dia) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 467.00 697.68 Tm
+(Prazo Previsto) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 668.80 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 676.88 Tm
+(Passo 0) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 676.88 Tm
+(Sair do zero hoje: abrir trilha e preparar VM/ambiente base para o MC6) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 676.88 Tm
+(20 min \(hoje\)) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 646.92 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 655.00 Tm
+(MC6) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 655.00 Tm
+(Arquitetura e instala\347\343o nativa do GLPI \(bare metal\)) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 655.00 Tm
+(2 semanas) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 625.04 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 633.12 Tm
+(MC7) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 633.12 Tm
+(Performance e seguran\347a do stack: Apache event, PHP-FPM, MariaDB e SO) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 633.12 Tm
+(2 semanas) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 603.16 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 611.24 Tm
+(MC8) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 611.24 Tm
+(Publica\347\343o e exposi\347\343o do GLPI: interno, direto e via proxy/WAF) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 611.24 Tm
+(1 semana) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 581.28 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 589.36 Tm
+(MC9) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 589.36 Tm
+(Entidade raiz, perfis e permiss\365es) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 589.36 Tm
+(1 semana) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 559.40 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 567.48 Tm
+(MC10) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 567.48 Tm
+(Base de chamados: categorias, SLA/OLA e a\347\365es autom\341ticas) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 567.48 Tm
+(1 semana) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 537.52 507.00 21.88 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 545.60 Tm
+(GATE 3) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 112.00 545.60 Tm
+(Implanta\347\343o nativa em 2 hosts \(projeto pr\341tico de consolida\347\343o\)) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 467.00 545.60 Tm
+(2 semanas) Tj
+ET
+Q
+q
+0.051 0.580 0.533 rg
+44.00 507.52 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 511.52 Tm
+(4. Combo T\351cnico: Linux Fundamentals + Docker Fundamentals \(DIO\)) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 501.52 507.00 0.60 re
+f
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 479.82 Tm
+(Linux \351 o alicerce da infraestrutura moderna \227 o pr\363prio GLPI bare metal \(MC6 e MC7\) j\341 coloca voc\352 em contato) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 466.04 Tm
+(com SO Linux, servi\347os e permiss\365es. Abaixo est\341 a trilha organizada para construir um h\341bito saud\341vel em Linux) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 452.27 Tm
+(\(~23h\) e conect\341-la ao Docker \(~15h\) no momento certo.) Tj
+ET
+Q
+q
+0.118 0.161 0.231 rg
+44.00 422.20 507.00 22.00 re
+f
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 429.20 Tm
+(Trilha) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 178.00 429.20 Tm
+(M\363dulos / Entregas Principais) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 388.00 429.20 Tm
+(Como Estudar Sem Dispersar) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 352.80 507.00 69.40 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 408.40 Tm
+(Linux Fundamentals \(~23h\)) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 408.40 Tm
+(1. Introdu\347\343o ao Linux e terminal) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 396.52 Tm
+(2. Usu\341rios, arquivos, diret\363rios e permiss\365es) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 384.64 Tm
+(3. Gerenciamento de pacotes e discos) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 372.76 Tm
+(4. Redes e servi\347os Linux em servidores +) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 360.88 Tm
+(desafios) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 408.40 Tm
+(Retomar do M\363dulo 1 marcando) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 396.52 Tm
+(exatamente onde parou. Praticar cada) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 384.64 Tm
+(comando no terminal \(n\343o apenas) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 372.76 Tm
+(assistir v\355deo\). Priorizar M\363d. 1 e 2) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 360.88 Tm
+(antes de acelerar Docker.) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 283.40 507.00 69.40 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 339.00 Tm
+(Docker Fundamentals) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 327.12 Tm
+(\(~15h\)) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 339.00 Tm
+(1. Introdu\347\343o ao Docker, imagens vs.) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 327.12 Tm
+(cont\352ineres e CLI) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 315.24 Tm
+(2. Dockerfile, Docker Compose, volumes e redes) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 303.36 Tm
+(3. Cluster e orquestra\347\343o com Docker Swarm) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 178.00 291.48 Tm
+(4. Projetos: app web, Compose e cluster local) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 339.00 Tm
+(Na Fase 1, apenas deixe o curso) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 327.12 Tm
+(mapeado. Na Fase 2 \(ap\363s Permiss\365es) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 315.24 Tm
+(no Linux\), aplique imediatamente na) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 303.36 Tm
+(pr\341tica: cont\352ineres usando comandos,) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 388.00 291.48 Tm
+(redes e volumes.) Tj
+ET
+Q
+q
+0.051 0.580 0.533 rg
+44.00 253.40 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 257.40 Tm
+(5. Bootcamp Microsoft DP-900: O Que \311, O Que Cai e Como Funciona o Voucher) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 247.40 507.00 0.60 re
+f
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 225.70 Tm
+(A certifica\347\343o Microsoft Certified: Azure Data Fundamentals \(DP-900\) \351 o exame oficial de n\355vel inicial da) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 211.92 Tm
+(Microsoft para validar conhecimentos b\341sicos sobre conceitos de dados e como eles funcionam nos servi\347os de) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 198.15 Tm
+(nuvem do Microsoft Azure. N\343o exige pr\351-requisitos formais e serve como porta de entrada para carreiras em) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 184.37 Tm
+(Dados, Cloud e Infraestrutura.) Tj
+ET
+Q
+q
+0.118 0.161 0.231 rg
+44.00 154.30 507.00 22.00 re
+f
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 161.30 Tm
+(Dom\355nio do Exame DP-900) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 224.00 161.30 Tm
+(Peso) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 276.00 161.30 Tm
+(Principais T\363picos Cobrados) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 108.66 507.00 45.64 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 140.50 Tm
+(1. Conceitos fundamentais de dados) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 224.00 140.50 Tm
+(15\22620%) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 140.50 Tm
+(Dados estruturados, semiestruturados \(JSON/XML\) e n\343o) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 128.62 Tm
+(estruturados; OLTP vs. OLAP; Batch vs. Streaming; an\341lise) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 116.74 Tm
+(descritiva, diagn\363stica, preditiva e prescritiva.) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 74.90 507.00 33.76 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 94.86 Tm
+(2. Dados relacionais no Azure) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 224.00 94.86 Tm
+(20\22625%) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 94.86 Tm
+(Tabelas, chaves, normaliza\347\343o e SQL; Azure SQL Database, Azure) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 82.98 Tm
+(SQL Managed Instance, Azure Database for PostgreSQL e MySQL.) Tj
+ET
+Q
+q
+0.820 0.860 0.900 RG 0.60 w
+44.00 38.00 m 551.00 38.00 l S
+0.450 0.510 0.600 rg
+BT /F1 8.20 Tf
+1 0 0 1 44.00 26.00 Tm
+(Painel Di\341rio de Execu\347\343o \227 Plano Integrado de Estudos) Tj ET
+BT /F1 8.20 Tf
+1 0 0 1 493.00 26.00 Tm
+(P\341gina 2 de 3) Tj ET
+Q
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5138 >>
+stream
+q
+0.118 0.161 0.231 rg
+44.00 774.00 507.00 22.00 re
+f
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 781.00 Tm
+(Dom\355nio do Exame DP-900) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 224.00 781.00 Tm
+(Peso) Tj
+ET
+Q
+q
+0.960 0.980 1.000 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 276.00 781.00 Tm
+(Principais T\363picos Cobrados) Tj
+ET
+Q
+q
+1.000 1.000 1.000 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 728.36 507.00 45.64 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 760.20 Tm
+(3. Dados n\343o relacionais no Azure) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 224.00 760.20 Tm
+(15\22620%) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 760.20 Tm
+(Modelos NoSQL \(documento, chave-valor, colunar, grafo\); Azure) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 748.32 Tm
+(Cosmos DB, Azure Blob Storage e Azure Data Lake Storage \(ADLS) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 736.44 Tm
+(Gen2\).) Tj
+ET
+Q
+q
+0.975 0.982 0.990 rg
+0.840 0.870 0.910 RG
+0.50 w
+44.00 682.72 507.00 45.64 re
+B
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F2 8.80 Tf
+1 0 0 1 50.00 714.56 Tm
+(4. An\341lise de dados no Azure) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 224.00 714.56 Tm
+(30\22635%) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 714.56 Tm
+(Maior peso da prova: Data Warehousing \(Azure Synapse) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 702.68 Tm
+(Analytics\), pipelines ETL/ELT \(Azure Data Factory\), Power BI,) Tj
+ET
+Q
+q
+0.100 0.150 0.230 rg
+BT
+/F1 8.80 Tf
+1 0 0 1 276.00 690.80 Tm
+(no\347\365es de Databricks e Stream Analytics.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 663.22 Tm
+(\225 Formato da prova oficial: Entre 40 e 60 quest\365es, dura\347\343o de 45 a 60 minutos, dispon\355vel em portugu\352s, nota) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 649.92 Tm
+(m\355nima de aprova\347\343o 700/1000.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 633.62 Tm
+(\225 Como funciona o voucher na DIO: Os bootcamps/acelera\347\365es da DIO com a Microsoft s\343o gratuitos para) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 620.32 Tm
+(estudar, mas os vouchers gratuitos ou com desconto costumam ser limitados e seguem regras espec\355ficas da) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 607.02 Tm
+(turma/edital vigente \(como concluir trilha e desafios dentro do prazo ou ficar entre os primeiros graduados\).) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 593.72 Tm
+(Confira na p\341gina do bootcamp se h\341 campanha de voucher ativa e qual o prazo limite.) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 52.00 577.42 Tm
+(\225 Apoio oficial complementar: Use tamb\351m o roteiro gratuito e o simulado oficial \(Practice Assessment\) no) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 564.12 Tm
+(Microsoft Learn, al\351m de ficar atento a eventos Microsoft Virtual Training Days / Cloud Skills Challenges que) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.50 Tf
+1 0 0 1 60.00 550.82 Tm
+(tamb\351m costumam oferecer descontos/vouchers.) Tj
+ET
+Q
+q
+0.051 0.580 0.533 rg
+44.00 524.02 4.00 17.00 re
+f
+Q
+q
+0.059 0.090 0.165 rg
+BT
+/F2 12.50 Tf
+1 0 0 1 54.00 528.02 Tm
+(6. Painel Di\341rio de Execu\347\343o e Links Diretos) Tj
+ET
+Q
+q
+0.820 0.860 0.900 rg
+44.00 518.02 507.00 0.60 re
+f
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 496.32 Tm
+(Todas as trilhas acima j\341 est\343o integradas ao seu Painel Di\341rio \(index.html\), com cron\364metro individual por tarefa,) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 482.55 Tm
+(totais acumulados por trilha, salvamento autom\341tico em localStorage e bot\365es de Exportar/Importar Backup em) Tj
+ET
+Q
+q
+0.150 0.200 0.280 rg
+BT
+/F1 9.70 Tf
+1 0 0 1 44.00 468.77 Tm
+(JSON e Imprimir/Salvar PDF.) Tj
+ET
+Q
+q
+0.060 0.090 0.160 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 52.00 451.20 Tm
+(\225 Trilha do Trainee \227 GLPI M\363dulo 3:) Tj
+ET
+Q
+q
+0.020 0.400 0.720 rg
+BT
+/F1 8.30 Tf
+1 0 0 1 60.00 438.40 Tm
+(https://claude.ai/artifact/PZr24KeRS4k4do38jef6wX?sk=pFzDVXGPrniz6ADJH9DmdA#play-15dd8cd198dd) Tj
+ET
+Q
+q
+0.060 0.090 0.160 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 52.00 422.70 Tm
+(\225 Forma\347\343o Linux Fundamentals \(DIO\):) Tj
+ET
+Q
+q
+0.020 0.400 0.720 rg
+BT
+/F1 8.30 Tf
+1 0 0 1 60.00 409.90 Tm
+(https://web.dio.me/track/formacao-linux-fundamentals) Tj
+ET
+Q
+q
+0.060 0.090 0.160 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 52.00 394.20 Tm
+(\225 Forma\347\343o Docker Fundamentals \(DIO\):) Tj
+ET
+Q
+q
+0.020 0.400 0.720 rg
+BT
+/F1 8.30 Tf
+1 0 0 1 60.00 381.40 Tm
+(https://web.dio.me/track/formacao-docker-fundamentals) Tj
+ET
+Q
+q
+0.060 0.090 0.160 rg
+BT
+/F2 9.50 Tf
+1 0 0 1 52.00 365.70 Tm
+(\225 Bootcamp Microsoft DP-900 \(DIO\):) Tj
+ET
+Q
+q
+0.020 0.400 0.720 rg
+BT
+/F1 8.30 Tf
+1 0 0 1 60.00 352.90 Tm
+(https://web.dio.me/track/microsoft-dp-900-certification) Tj
+ET
+Q
+q
+0.820 0.860 0.900 RG 0.60 w
+44.00 38.00 m 551.00 38.00 l S
+0.450 0.510 0.600 rg
+BT /F1 8.20 Tf
+1 0 0 1 44.00 26.00 Tm
+(Painel Di\341rio de Execu\347\343o \227 Plano Integrado de Estudos) Tj ET
+BT /F1 8.20 Tf
+1 0 0 1 493.00 26.00 Tm
+(P\341gina 3 de 3) Tj ET
+Q
+endstream
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [60.00 436.40 463.55 448.40] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://claude.ai/artifact/PZr24KeRS4k4do38jef6wX?sk=pFzDVXGPrniz6ADJH9DmdA#play-15dd8cd198dd) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [60.00 407.90 268.75 419.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://web.dio.me/track/formacao-linux-fundamentals) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [60.00 379.40 275.22 391.40] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://web.dio.me/track/formacao-docker-fundamentals) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [60.00 350.90 274.80 362.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://web.dio.me/track/microsoft-dp-900-certification) >> >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R /Annots [10 0 R 11 0 R 12 0 R 13 0 R] >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000008707 00000 n 
+0000008843 00000 n 
+0000019199 00000 n 
+0000019335 00000 n 
+0000024524 00000 n 
+0000024757 00000 n 
+0000024949 00000 n 
+0000025142 00000 n 
+0000025337 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+25512
+%%EOF

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Diário — Sprint Gate 3 & Chamados</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-gate" id="auth-gate">
+    <form class="auth-card" onsubmit="realizarLogin(event)">
+      <h2>Acesso ao Painel</h2>
+      <p class="panel-subtitle">Informe seu usuário e senha de 4 dígitos</p>
+      <input type="text" id="auth-usuario" placeholder="Nome do usuário" autocomplete="username" required />
+      <input type="password" id="auth-senha" placeholder="Senha (4 dígitos)" inputmode="numeric" maxlength="4" pattern="\d{4}" autocomplete="current-password" required />
+      <p class="auth-erro hidden" id="auth-erro">Usuário ou senha inválidos.</p>
+      <button type="submit" class="btn-primary">Entrar</button>
+    </form>
+  </div>
+
+  <div class="container hidden" id="app-container">
+    <header>
+      <div>
+        <h1>Painel Diário de Execução</h1>
+        <div class="save-status" id="save-status">Progresso salvo automaticamente neste navegador • Tempo total: <strong id="total-tracked-time">00:00:00</strong></div>
+      </div>
+      <div class="header-actions">
+        <button class="primary" onclick="novoDiaLeitura()">Novo Dia (Zerar Leitura)</button>
+        <button onclick="abrirHistorico()">Histórico</button>
+      </div>
+    </header>
+
+    <section class="panel hub-estudos-panel" id="hub-estudos-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Arsenal de Estudos</h2>
+          <p class="panel-subtitle">Suas matérias, bootcamps, links, materiais de apoio e prints em um só lugar</p>
+        </div>
+        <div class="panel-tags">
+          <span class="tag" id="hub-estudos-count">0 itens</span>
+          <button type="button" class="btn-secondary btn-compact" onclick="toggleFormNovoEstudo()">+ Nova Matéria / Bootcamp</button>
+        </div>
+      </div>
+
+      <div class="hub-filtros">
+        <input type="text" id="hub-busca" placeholder="Buscar matéria, bootcamp, link ou material..." oninput="renderizarHubEstudos()" />
+        <select id="hub-filtro-categoria" onchange="renderizarHubEstudos()">
+          <option value="todas">Todas as categorias</option>
+          <option value="Matéria">Matéria</option>
+          <option value="Bootcamp">Bootcamp</option>
+          <option value="Curso">Curso</option>
+          <option value="Trilha">Trilha</option>
+          <option value="Outro">Outro</option>
+        </select>
+      </div>
+
+      <div class="hub-form-novo hidden" id="hub-form-novo">
+        <div class="hub-form-grid">
+          <input type="text" id="hub-novo-titulo" placeholder="Título (ex: Bootcamp DP-900, Redes de Computadores...)" />
+          <select id="hub-novo-categoria">
+            <option value="Matéria">Matéria</option>
+            <option value="Bootcamp">Bootcamp</option>
+            <option value="Curso">Curso</option>
+            <option value="Trilha">Trilha</option>
+            <option value="Outro">Outro</option>
+          </select>
+          <select id="hub-novo-status">
+            <option value="Em andamento">Em andamento</option>
+            <option value="Planejado">Planejado</option>
+            <option value="Pausado">Pausado</option>
+            <option value="Concluído">Concluído</option>
+          </select>
+        </div>
+        <textarea id="hub-novo-materiais" rows="2" placeholder="Materiais de estudo, resumos, anotações ou onde parou..."></textarea>
+        <div class="hub-form-actions">
+          <button type="button" class="btn-primary" onclick="adicionarItemHubEstudos()">Salvar no Arsenal</button>
+          <button type="button" class="btn-secondary" onclick="toggleFormNovoEstudo(false)">Cancelar</button>
+        </div>
+      </div>
+
+      <div class="hub-grid" id="hub-estudos-grid"></div>
+    </section>
+
+    <!-- Indicadores de Progresso -->
+    <section class="kpi-grid hidden">
+      <div class="kpi-card">
+        <div class="kpi-label">Fila de Chamados</div>
+        <div class="kpi-value" id="kpi-chamados">0 / 6</div>
+        <div class="progress-bar"><div class="progress-fill" id="bar-chamados"></div></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Sprint • GLPI (Mód. 3)</div>
+        <div class="kpi-value" id="kpi-trainee">0%</div>
+        <div class="progress-bar"><div class="progress-fill" id="bar-trainee" style="background: var(--blue);"></div></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Linux + Docker + DP-900 (Pausado)</div>
+        <div class="kpi-value" id="kpi-cursos">0%</div>
+        <div class="progress-bar"><div class="progress-fill" id="bar-cursos" style="background: var(--purple);"></div></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Leitura Hoje</div>
+        <div class="kpi-value" id="kpi-leitura">0 / 30 min</div>
+        <div class="progress-bar"><div class="progress-fill" id="bar-leitura" style="background: var(--amber);"></div></div>
+      </div>
+    </section>
+
+    <!-- Plano de Execução: Sprint Gate 3 vs Pós-Gate -->
+    <section class="panel execution-panel hidden" id="execution-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Modo Sprint • Reta Final Gate 3 (Apresentação Semana que Vem)</h2>
+          <p class="panel-subtitle">Energia concentrada em zerar o Módulo 3 (MC6 ao MC11) + implantar 2 hosts</p>
+        </div>
+        <div class="phase-switcher" role="group" aria-label="Selecionar fase do plano">
+          <button class="phase-btn" id="btn-fase1" onclick="alterarFaseAtiva('fase1')">Sprint Gate 3 (Ativo)</button>
+          <button class="phase-btn" id="btn-fase2" onclick="alterarFaseAtiva('fase2')">Pós-Gate: Rotação Normal</button>
+        </div>
+      </div>
+
+      <div class="execution-grid">
+        <div class="exec-card">
+          <div class="exec-label">1. Prioridade Absoluta (Hoje → Entrega)</div>
+          <div class="exec-title">GLPI Módulo 3 (Todos os Dias)</div>
+          <div class="exec-meta">1h30–2h/noite (dias úteis) + 2 turnos Sáb/Dom • Do zero ao GATE 3</div>
+        </div>
+        <div class="exec-card">
+          <div class="exec-label">2. Prontidão para Defesa</div>
+          <div class="exec-title" id="phase-readiness-title">Sprint Gate 3: 0 / 8 etapas concluídas</div>
+          <div class="progress-bar exec-progress">
+            <div class="progress-fill" id="bar-phase-readiness" style="background: var(--blue);"></div>
+          </div>
+          <div class="exec-meta" id="phase-readiness-desc">Feche MC6 ao MC11 até Domingo para deixar Seg–Qui livres para os 2 hosts e ensaio.</div>
+        </div>
+        <div class="exec-card">
+          <div class="exec-label">3. Protocolo Anti-Dispersão</div>
+          <div class="exec-title">Documentar Fazendo • Regra dos 10 min</div>
+          <div class="exec-meta">Terminou um lab? Tire print e já cole no relatório/slides na hora.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda Interativa por Dia da Semana + Reposição -->
+    <section class="panel agenda-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Agenda de Estudos da Semana</h2>
+          <p class="panel-subtitle" id="day-focus-text">Selecione o dia para ver e marcar os estudos planejados</p>
+        </div>
+        <div class="panel-tags">
+          <span class="tag timer-tag" id="total-agenda">⏱ 00:00:00</span>
+          <button class="small-action-btn" onclick="novaSemanaAgenda()">Nova Semana (Zerar Agenda)</button>
+        </div>
+      </div>
+
+      <div class="day-bar-inner">
+        <div class="day-buttons" id="day-buttons"></div>
+      </div>
+
+      <div class="agenda-content" id="agenda-content"></div>
+
+      <div class="makeup-box" id="makeup-box"></div>
+    </section>
+
+    <!-- Chamados + Leitura -->
+    <section class="main-grid" id="main-grid">
+      <div class="panel panel-chamados">
+        <div class="panel-header">
+          <div>
+            <h2>Fila Pessoal de Chamados</h2>
+            <p class="panel-subtitle">Passe o mouse nos ambientes para pré-visualizar ou clique para abrir GLPI / Remmina</p>
+          </div>
+          <div class="panel-tags">
+            <span class="tag timer-tag" id="total-chamados">⏱ 00:00:00</span>
+            <span class="tag">1 por dia útil</span>
+          </div>
+        </div>
+
+        <!-- Ambientes GLPI / Remmina -->
+        <div class="env-bar" id="env-bar"></div>
+        <div class="env-drawer" id="env-drawer" hidden></div>
+
+        <ul class="checklist" id="list-chamados"></ul>
+        <div class="add-row">
+          <input type="text" id="input-chamado" placeholder="Adicionar novo chamado (ex: #750 [CNPq] - Ajuste GLPI)..." />
+          <button onclick="addChamado()">Adicionar</button>
+        </div>
+      </div>
+
+      <div class="panel panel-leitura" id="panel-leitura">
+        <div class="panel-header">
+          <div>
+            <h2>Leitura Diária & Comparativo Semanal</h2>
+            <p class="panel-subtitle" id="reading-summary-subtitle">Modo Sprint: mantenha 15 min antes de dormir para preservar o hábito sem tirar tempo do Gate 3</p>
+          </div>
+          <div class="panel-tags">
+            <div class="size-switcher" role="group" aria-label="Tamanho do bloco de leitura">
+              <button class="size-btn" data-size="compacto" onclick="alterarTamanhoLeitura('compacto')">Compacto</button>
+              <button class="size-btn" data-size="padrao" onclick="alterarTamanhoLeitura('padrao')">Padrão</button>
+              <button class="size-btn" data-size="expandido" onclick="alterarTamanhoLeitura('expandido')">Largura Total</button>
+            </div>
+            <button class="small-action-btn" id="btn-collapse-leitura" onclick="alternarRecolherLeitura()">Recolher</button>
+          </div>
+        </div>
+
+        <div class="reading-body" id="reading-body">
+          <div class="reading-grid">
+            <div class="read-box">
+              <h3>Leitura Educacional</h3>
+              <p>Livros do Trainee (pós-almoço ou pré-estudo)</p>
+              <div class="book-meta-row">
+                <input type="text" id="livro-edu" placeholder="Livro atual (ex: Redes de Computadores)" oninput="atualizarLivroLeitura('livroEdu', this.value)" />
+                <input type="text" class="page-input" id="pagina-edu" placeholder="Pág./Cap." oninput="atualizarLivroLeitura('paginaEdu', this.value)" />
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="bar-edu" style="background: var(--blue);"></div>
+              </div>
+              <div class="read-controls">
+                <span class="read-time" id="time-edu">0 / 15m</span>
+                <div class="btn-group">
+                  <button onclick="alterarLeitura('edu', -5)">-5</button>
+                  <button onclick="alterarLeitura('edu', 5)">+5</button>
+                  <button class="primary" onclick="alterarLeitura('edu', 15)">+15</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="read-box">
+              <h3>Leitura Recreativa</h3>
+              <p>Livro de hábito (15 min antes de dormir)</p>
+              <div class="book-meta-row">
+                <input type="text" id="livro-rec" placeholder="Livro atual (ex: Hábitos Atômicos)" oninput="atualizarLivroLeitura('livroRec', this.value)" />
+                <input type="text" class="page-input" id="pagina-rec" placeholder="Pág./Cap." oninput="atualizarLivroLeitura('paginaRec', this.value)" />
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="bar-rec" style="background: var(--green);"></div>
+              </div>
+              <div class="read-controls">
+                <span class="read-time" id="time-rec">0 / 15m</span>
+                <div class="btn-group">
+                  <button onclick="alterarLeitura('rec', -5)">-5</button>
+                  <button onclick="alterarLeitura('rec', 5)">+5</button>
+                  <button class="primary" onclick="alterarLeitura('rec', 15)">+15</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reading-weekly-section" id="reading-weekly-section">
+            <div class="weekly-stats-row" id="weekly-reading-stats"></div>
+            <div class="weekly-chart-box">
+              <div class="weekly-chart-header">
+                <span>Comparativo da Semana (Seg → Dom)</span>
+                <span class="chart-legend">
+                  <i class="legend-dot" style="background: var(--blue);"></i> Educacional
+                  <i class="legend-dot" style="background: var(--green); margin-left: 10px;"></i> Recreativa
+                </span>
+              </div>
+              <div class="weekly-bars" id="weekly-reading-bars"></div>
+            </div>
+            <div class="weekly-books-log" id="weekly-books-log"></div>
+          </div>
+
+          <textarea id="notas-leitura" placeholder="Anote até 3 ideias-chave da leitura de hoje ou onde parou..." oninput="salvarNotas(this.value)"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trilhas Técnicas (2x2) -->
+    <section class="trilhas-grid">
+      <div class="panel" id="panel-trainee">
+        <div class="panel-header">
+          <div>
+            <h2>Trainee • GLPI (Mód. 3) — FOCO TOTAL</h2>
+            <p class="panel-subtitle">Sprint de 7 dias • Passo 0 + MC6 ao MC11 + GATE 3 (2 hosts)</p>
+          </div>
+          <div class="panel-tags">
+            <a class="tag link-tag" href="https://claude.ai/artifact/PZr24KeRS4k4do38jef6wX?sk=pFzDVXGPrniz6ADJH9DmdA#play-15dd8cd198dd" target="_blank" rel="noopener noreferrer">Abrir Trilha ↗</a>
+            <span class="tag timer-tag" id="total-trainee">⏱ 00:00:00</span>
+            <span class="tag">Seg a Dom (Sprint)</span>
+          </div>
+        </div>
+        <ul class="checklist" id="list-trainee"></ul>
+        <div class="add-row">
+          <input type="text" id="input-trainee" placeholder="Novo subpasso do GLPI (ex: MC11 - Importar CSV 30 cat.)..." />
+          <button onclick="addModulo('trainee')">+</button>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-linux">
+        <div class="panel-header">
+          <div>
+            <h2>Linux Fundamentals (DIO)</h2>
+            <p class="panel-subtitle">~23h • Retoma imediatamente após a defesa do Gate 3</p>
+          </div>
+          <div class="panel-tags">
+            <a class="tag link-tag" href="https://web.dio.me/track/formacao-linux-fundamentals" target="_blank" rel="noopener noreferrer">Abrir Curso ↗</a>
+            <span class="tag timer-tag" id="total-linux">⏱ 00:00:00</span>
+            <span class="tag">Pausado (Pós-Gate 3)</span>
+          </div>
+        </div>
+        <ul class="checklist" id="list-linux"></ul>
+        <div class="add-row">
+          <input type="text" id="input-linux" placeholder="Nova aula / anotação de onde parou no Linux..." />
+          <button onclick="addModulo('linux')">+</button>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-docker">
+        <div class="panel-header">
+          <div>
+            <h2>Docker Fundamentals (DIO)</h2>
+            <p class="panel-subtitle">~15h • Combo com Linux (entra após Gate 3 + Base Linux)</p>
+          </div>
+          <div class="panel-tags">
+            <a class="tag link-tag" href="https://web.dio.me/track/formacao-docker-fundamentals" target="_blank" rel="noopener noreferrer">Abrir Curso ↗</a>
+            <span class="tag timer-tag" id="total-docker">⏱ 00:00:00</span>
+            <span class="tag">Pausado (Pós-Gate 3)</span>
+          </div>
+        </div>
+        <ul class="checklist" id="list-docker"></ul>
+        <div class="add-row">
+          <input type="text" id="input-docker" placeholder="Nova etapa de Docker..." />
+          <button onclick="addModulo('docker')">+</button>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-bootcamp">
+        <div class="panel-header">
+          <div>
+            <h2>Bootcamp Microsoft DP-900 (DIO)</h2>
+            <p class="panel-subtitle">Azure Data Fundamentals • Retoma após a apresentação</p>
+          </div>
+          <div class="panel-tags">
+            <a class="tag link-tag" href="https://web.dio.me/track/microsoft-dp-900-certification" target="_blank" rel="noopener noreferrer">Abrir Bootcamp ↗</a>
+            <span class="tag timer-tag" id="total-bootcamp">⏱ 00:00:00</span>
+            <span class="tag">Pausado (Pós-Gate 3)</span>
+          </div>
+        </div>
+        <ul class="checklist" id="list-bootcamp"></ul>
+        <div class="add-row">
+          <input type="text" id="input-bootcamp" placeholder="Nova aula ou simulado DP-900..." />
+          <button onclick="addModulo('bootcamp')">+</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="hub-modal-backdrop hidden" id="hub-print-modal" onclick="fecharModalPrint(event)">
+    <div class="hub-modal-content">
+      <button type="button" class="hub-modal-close" onclick="fecharModalPrint()">✕</button>
+      <img id="hub-print-modal-img" src="" alt="Print ampliado" />
+      <p id="hub-print-modal-legenda"></p>
+    </div>
+  </div>
+
+  <div class="hub-modal-backdrop hidden" id="historico-modal" onclick="fecharHistorico(event)">
+    <div class="hub-modal-content historico-modal-box">
+      <button type="button" class="hub-modal-close" onclick="fecharHistorico()">✕</button>
+      <h2 style="margin: 0 0 8px 0;">Histórico do Último Acesso</h2>
+      <div id="historico-conteudo" class="historico-conteudo"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
